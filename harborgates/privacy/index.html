@@ -21,12 +21,12 @@
 </ul>
 <h3>Stored on your phone</h3>
 <ul>
-<li>your solved levels, stars and streak, the moves of the level you are playing, your hints and your settings</li>
-<li>whether you have bought the one-time purchase that removes ads</li>
+<li>your solved levels, stars and streak, the moves of one unfinished level and one unfinished daily puzzle, your hints and your settings</li>
+<li>whether you have bought the one-time purchase that removes ads, and whether an unlock code was entered</li>
 <li>your ad consent choice and a count used to space out ads</li>
 </ul>
 <h3>Android backup</h3>
-<p>Android may copy the app's data: your solved levels, stars and streak, the moves of the level you are playing, your hints and your settings. The copy goes to your own Google account if you have turned on backup, and Android may move the data to a new phone when you set one up. Only the files holding that data are included, not the purchase record or anything belonging to ads. This is Android's feature: we cannot see that copy. Android describes it in <a href="https://developer.android.com/identity/data/autobackup">Android Auto Backup</a>.</p>
+<p>Android may copy the app's data: your solved levels, stars and streak, the moves of one unfinished level and one unfinished daily puzzle, your hints and your settings. The copy goes to your own Google account if you have turned on backup, and Android may move the data to a new phone when you set one up. Only the files holding that data are included, not the purchase record or anything belonging to ads. This is Android's feature: we cannot see that copy. Android describes it in <a href="https://developer.android.com/identity/data/autobackup">Android Auto Backup</a>.</p>
 <h3>When your content leaves the phone</h3>
 <ul>
 <li>Android backup, if you turned it on (above).</li>
@@ -42,10 +42,11 @@
 </ul>
 <p>Google uses this for advertising, analytics and fraud prevention, and encrypts it in transit (TLS). The app does not hand your content to the ads library. You can reset or delete the advertising ID in the Android settings.</p>
 <h3>Consent: User Messaging Platform (UMP)</h3>
-<p>Each time the app opens (except once you have bought the purchase that removes ads, see below), Google's User Messaging Platform (UMP) checks with Google whether you must be asked for consent where you are; like any internet request, this shows Google your IP address. Where consent is required you see a message, your choice is kept on your phone, and you can change it under "Ad privacy options" in the app's settings (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). The ads library is started only once this check, on this launch or an earlier one, has allowed ads to be requested.</p>
+<p>Each time the app opens (except once you have bought the purchase that removes ads or entered an unlock code, see below), Google's User Messaging Platform (UMP) checks with Google whether you must be asked for consent where you are; like any internet request, this shows Google your IP address. Where consent is required you see a message, your choice is kept on your phone, and you can change it under "Ad privacy options" in the app's settings (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). The ads library is started only once this check, on this launch or an earlier one, has allowed ads to be requested.</p>
 <p>After you buy the one-time purchase that removes ads, the app requests and shows no more ads, and it no longer starts the ads library or the consent check once Google Play has confirmed the purchase on this phone.</p>
 <h3>Purchases: Google Play Billing</h3>
 <p>The one-time purchase that removes ads is sold by Google Play through Google Play Billing. You pay Google; the app never sees your card or bank details. The app asks Google Play whether your account owns the purchase and remembers the answer. Google also states that its billing library logs whether billing requests succeed and any connection problems, to improve the library (<a href="https://developer.android.com/google/play/billing/release-notes">Google Play Billing Library release notes (logging, version 6.0)</a>). Google's own privacy policy covers your payment.</p>
+<p>The settings also take an unlock code, which opens the same as the purchase, and from the next launch on the ads library and the consent check are no longer started. The app checks the code on your phone and sends it to nobody.</p>
 <h3>What we can see</h3>
 <ul>
 <li>From Google Play: install figures, reviews, crash reports from people who chose to share diagnostics with Google (<a href="https://support.google.com/googleplay/android-developer/answer/9844486?hl=en">Play Console Help: Android vitals</a>), and orders: item, price, taxes and history, which can be looked up by the buyer's email (<a href="https://support.google.com/googleplay/android-developer/answer/2741495?hl=en">Play Console Help: orders</a>).</li>
@@ -84,12 +85,12 @@
 </ul>
 <h3>Lưu trên điện thoại</h3>
 <ul>
-<li>màn đã giải, sao và chuỗi ngày, các nước đi của màn đang chơi dở, số gợi ý và cài đặt</li>
-<li>việc bạn đã mua gói mua một lần để bỏ quảng cáo hay chưa</li>
+<li>màn đã giải, sao và chuỗi ngày, các nước đi của một màn và một câu đố trong ngày đang chơi dở, số gợi ý và cài đặt</li>
+<li>việc bạn đã mua gói mua một lần để bỏ quảng cáo hay chưa, và việc đã nhập mã mở khóa hay chưa</li>
 <li>lựa chọn đồng ý quảng cáo và một bộ đếm để giãn cách quảng cáo</li>
 </ul>
 <h3>Bản sao lưu của Android</h3>
-<p>Android có thể chép dữ liệu của app: màn đã giải, sao và chuỗi ngày, các nước đi của màn đang chơi dở, số gợi ý và cài đặt. Bản chép nằm trong tài khoản Google của chính bạn nếu bạn đã bật sao lưu, và Android có thể chuyển dữ liệu sang máy mới khi bạn thiết lập máy. Chỉ các file chứa dữ liệu đó được đưa vào, không gồm thông tin mua hàng hay dữ liệu quảng cáo. Đây là tính năng của Android: chúng tôi không xem được bản sao đó. Android mô tả ở <a href="https://developer.android.com/identity/data/autobackup">Android Auto Backup</a>.</p>
+<p>Android có thể chép dữ liệu của app: màn đã giải, sao và chuỗi ngày, các nước đi của một màn và một câu đố trong ngày đang chơi dở, số gợi ý và cài đặt. Bản chép nằm trong tài khoản Google của chính bạn nếu bạn đã bật sao lưu, và Android có thể chuyển dữ liệu sang máy mới khi bạn thiết lập máy. Chỉ các file chứa dữ liệu đó được đưa vào, không gồm thông tin mua hàng hay dữ liệu quảng cáo. Đây là tính năng của Android: chúng tôi không xem được bản sao đó. Android mô tả ở <a href="https://developer.android.com/identity/data/autobackup">Android Auto Backup</a>.</p>
 <h3>Khi nào nội dung của bạn ra khỏi điện thoại</h3>
 <ul>
 <li>Bản sao lưu của Android, nếu bạn đã bật (ở trên).</li>
@@ -105,10 +106,11 @@
 </ul>
 <p>Google dùng dữ liệu này cho quảng cáo, phân tích và chống gian lận, và mã hóa khi truyền (TLS). App không đưa nội dung của bạn cho thư viện quảng cáo. Bạn có thể đặt lại hoặc xóa mã quảng cáo trong phần cài đặt Android.</p>
 <h3>Đồng ý quảng cáo: User Messaging Platform (UMP)</h3>
-<p>Mỗi lần mở app (trừ khi bạn đã mua gói bỏ quảng cáo, xem bên dưới), User Messaging Platform (UMP) của Google hỏi Google xem ở nơi bạn đang ở có cần xin đồng ý không; như mọi kết nối mạng, Google thấy địa chỉ IP của bạn. Nơi nào bắt buộc thì bạn sẽ thấy một bảng hỏi, lựa chọn được lưu trên máy, và bạn đổi lại được ở mục "Tùy chọn quyền riêng tư quảng cáo" trong cài đặt của app (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). Thư viện quảng cáo chỉ được khởi động khi bước kiểm tra này, ở lần mở này hoặc một lần trước đó, đã cho phép xin quảng cáo.</p>
+<p>Mỗi lần mở app (trừ khi bạn đã mua gói bỏ quảng cáo hoặc đã nhập mã mở khóa, xem bên dưới), User Messaging Platform (UMP) của Google hỏi Google xem ở nơi bạn đang ở có cần xin đồng ý không; như mọi kết nối mạng, Google thấy địa chỉ IP của bạn. Nơi nào bắt buộc thì bạn sẽ thấy một bảng hỏi, lựa chọn được lưu trên máy, và bạn đổi lại được ở mục "Tùy chọn quyền riêng tư quảng cáo" trong cài đặt của app (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). Thư viện quảng cáo chỉ được khởi động khi bước kiểm tra này, ở lần mở này hoặc một lần trước đó, đã cho phép xin quảng cáo.</p>
 <p>Sau khi bạn mua gói mua một lần để bỏ quảng cáo, app không xin và không hiện quảng cáo nữa, và khi Google Play đã xác nhận giao dịch mua trên điện thoại này thì app không còn khởi động thư viện quảng cáo hay bước kiểm tra đồng ý.</p>
 <h3>Mua hàng: Google Play Billing</h3>
 <p>Gói mua một lần để bỏ quảng cáo do Google Play bán, qua Google Play Billing. Bạn trả tiền cho Google; app không bao giờ thấy thẻ hay tài khoản ngân hàng của bạn. App hỏi Google Play xem tài khoản của bạn đã mua chưa và ghi nhớ câu trả lời. Google cũng cho biết thư viện thanh toán ghi lại việc yêu cầu thanh toán thành công hay thất bại và lỗi kết nối, để cải thiện thư viện (<a href="https://developer.android.com/google/play/billing/release-notes">Google Play Billing Library release notes (logging, version 6.0)</a>). Việc thanh toán theo chính sách quyền riêng tư của Google.</p>
+<p>Phần cài đặt còn nhận mã mở khóa, có tác dụng như khi mua, và từ lần mở app sau, thư viện quảng cáo cùng bước kiểm tra đồng ý không còn khởi động. App kiểm tra mã ngay trên điện thoại và không gửi mã cho ai.</p>
 <h3>Chúng tôi thấy được gì</h3>
 <ul>
 <li>Từ Google Play: số liệu cài đặt, đánh giá, báo cáo lỗi của những người đã đồng ý chia sẻ dữ liệu chẩn đoán với Google (<a href="https://support.google.com/googleplay/android-developer/answer/9844486?hl=en">Play Console Help: Android vitals</a>), và đơn hàng: món mua, giá, thuế và lịch sử, tra được theo email người mua (<a href="https://support.google.com/googleplay/android-developer/answer/2741495?hl=en">Play Console Help: orders</a>).</li>

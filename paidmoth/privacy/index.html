@@ -26,7 +26,7 @@
 <li>your item list, quotes, invoices and settings</li>
 <li>a copy of a PDF you share, removed at a later share once it is more than 24 hours old</li>
 <li>if the app ever cannot read its saved data, a copy of that unreadable file, which can still contain clients' details and documents. Android backup includes it too. Deleting things inside the app does not remove this copy; "Clear storage" or uninstalling does</li>
-<li>whether you have bought the one-time Pro purchase</li>
+<li>whether you have bought the one-time Pro purchase, and whether an unlock code was entered</li>
 <li>your ad consent choice</li>
 </ul>
 <p>Your clients are other people. We never receive their details. The app keeps them on your phone, and they leave it only in the PDFs and backup files you share or save, or through Android backup if it is on (below). You decide who receives the documents you make.</p>
@@ -50,10 +50,11 @@
 </ul>
 <p>Google uses this for advertising, analytics and fraud prevention, and encrypts it in transit (TLS). The app does not hand your content to the ads library. You can reset or delete the advertising ID in the Android settings.</p>
 <h3>Consent: User Messaging Platform (UMP)</h3>
-<p>Each time the app opens (except once you have bought the one-time Pro purchase, see below), Google's User Messaging Platform (UMP) checks with Google whether you must be asked for consent where you are; like any internet request, this shows Google your IP address. Where consent is required you see a message, your choice is kept on your phone, and you can change it under "Ad privacy options" in the app's settings (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). The ads library is started only once this check, on this launch or an earlier one, has allowed ads to be requested.</p>
+<p>Each time the app opens (except once you have bought the one-time Pro purchase or entered an unlock code, see below), Google's User Messaging Platform (UMP) checks with Google whether you must be asked for consent where you are; like any internet request, this shows Google your IP address. Where consent is required you see a message, your choice is kept on your phone, and you can change it under "Ad privacy options" in the app's settings (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). The ads library is started only once this check, on this launch or an earlier one, has allowed ads to be requested.</p>
 <p>After you buy the one-time Pro purchase, the app requests and shows no more ads, and it no longer starts the ads library or the consent check once Google Play has confirmed the purchase on this phone.</p>
 <h3>Purchases: Google Play Billing</h3>
 <p>The one-time Pro purchase is sold by Google Play through Google Play Billing. You pay Google; the app never sees your card or bank details. The app asks Google Play whether your account owns the purchase and remembers the answer. Google also states that its billing library logs whether billing requests succeed and any connection problems, to improve the library (<a href="https://developer.android.com/google/play/billing/release-notes">Google Play Billing Library release notes (logging, version 6.0)</a>). Google's own privacy policy covers your payment.</p>
+<p>The settings also take an unlock code, which opens the same as the purchase, and from the next launch on the ads library and the consent check are no longer started. The app checks the code on your phone and sends it to nobody.</p>
 <h3>What we can see</h3>
 <ul>
 <li>From Google Play: install figures, reviews, crash reports from people who chose to share diagnostics with Google (<a href="https://support.google.com/googleplay/android-developer/answer/9844486?hl=en">Play Console Help: Android vitals</a>), and orders: item, price, taxes and history, which can be looked up by the buyer's email (<a href="https://support.google.com/googleplay/android-developer/answer/2741495?hl=en">Play Console Help: orders</a>).</li>
@@ -101,7 +102,7 @@
 <li>danh sách mặt hàng, báo giá, hóa đơn và cài đặt</li>
 <li>bản sao của PDF bạn chia sẻ, được dọn ở lần chia sẻ sau khi đã quá 24 giờ</li>
 <li>nếu có lúc app không đọc được dữ liệu đã lưu, một bản chép của file hỏng đó, trong đó có thể vẫn còn thông tin khách hàng và chứng từ. Bản sao lưu của Android cũng gồm file này. Xóa từng mục trong app không xóa bản chép này; "Xóa dữ liệu" hoặc gỡ app thì xóa được</li>
-<li>việc bạn đã mua gói Pro mua một lần hay chưa</li>
+<li>việc bạn đã mua gói Pro mua một lần hay chưa, và việc đã nhập mã mở khóa hay chưa</li>
 <li>lựa chọn đồng ý quảng cáo</li>
 </ul>
 <p>Khách hàng là người khác. Chúng tôi không bao giờ nhận được thông tin của họ. App lưu thông tin đó trên điện thoại của bạn, và nó chỉ ra khỏi máy qua PDF và file sao lưu bạn chia sẻ hoặc lưu, hoặc qua bản sao lưu của Android nếu bạn đã bật (ở dưới). Bạn quyết định ai nhận chứng từ.</p>
@@ -125,10 +126,11 @@
 </ul>
 <p>Google dùng dữ liệu này cho quảng cáo, phân tích và chống gian lận, và mã hóa khi truyền (TLS). App không đưa nội dung của bạn cho thư viện quảng cáo. Bạn có thể đặt lại hoặc xóa mã quảng cáo trong phần cài đặt Android.</p>
 <h3>Đồng ý quảng cáo: User Messaging Platform (UMP)</h3>
-<p>Mỗi lần mở app (trừ khi bạn đã mua gói Pro, xem bên dưới), User Messaging Platform (UMP) của Google hỏi Google xem ở nơi bạn đang ở có cần xin đồng ý không; như mọi kết nối mạng, Google thấy địa chỉ IP của bạn. Nơi nào bắt buộc thì bạn sẽ thấy một bảng hỏi, lựa chọn được lưu trên máy, và bạn đổi lại được ở mục "Tùy chọn quyền riêng tư quảng cáo" trong cài đặt của app (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). Thư viện quảng cáo chỉ được khởi động khi bước kiểm tra này, ở lần mở này hoặc một lần trước đó, đã cho phép xin quảng cáo.</p>
+<p>Mỗi lần mở app (trừ khi bạn đã mua gói Pro hoặc đã nhập mã mở khóa, xem bên dưới), User Messaging Platform (UMP) của Google hỏi Google xem ở nơi bạn đang ở có cần xin đồng ý không; như mọi kết nối mạng, Google thấy địa chỉ IP của bạn. Nơi nào bắt buộc thì bạn sẽ thấy một bảng hỏi, lựa chọn được lưu trên máy, và bạn đổi lại được ở mục "Tùy chọn quyền riêng tư quảng cáo" trong cài đặt của app (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). Thư viện quảng cáo chỉ được khởi động khi bước kiểm tra này, ở lần mở này hoặc một lần trước đó, đã cho phép xin quảng cáo.</p>
 <p>Sau khi bạn mua gói Pro mua một lần, app không xin và không hiện quảng cáo nữa, và khi Google Play đã xác nhận giao dịch mua trên điện thoại này thì app không còn khởi động thư viện quảng cáo hay bước kiểm tra đồng ý.</p>
 <h3>Mua hàng: Google Play Billing</h3>
 <p>Gói Pro mua một lần do Google Play bán, qua Google Play Billing. Bạn trả tiền cho Google; app không bao giờ thấy thẻ hay tài khoản ngân hàng của bạn. App hỏi Google Play xem tài khoản của bạn đã mua chưa và ghi nhớ câu trả lời. Google cũng cho biết thư viện thanh toán ghi lại việc yêu cầu thanh toán thành công hay thất bại và lỗi kết nối, để cải thiện thư viện (<a href="https://developer.android.com/google/play/billing/release-notes">Google Play Billing Library release notes (logging, version 6.0)</a>). Việc thanh toán theo chính sách quyền riêng tư của Google.</p>
+<p>Phần cài đặt còn nhận mã mở khóa, có tác dụng như khi mua, và từ lần mở app sau, thư viện quảng cáo cùng bước kiểm tra đồng ý không còn khởi động. App kiểm tra mã ngay trên điện thoại và không gửi mã cho ai.</p>
 <h3>Chúng tôi thấy được gì</h3>
 <ul>
 <li>Từ Google Play: số liệu cài đặt, đánh giá, báo cáo lỗi của những người đã đồng ý chia sẻ dữ liệu chẩn đoán với Google (<a href="https://support.google.com/googleplay/android-developer/answer/9844486?hl=en">Play Console Help: Android vitals</a>), và đơn hàng: món mua, giá, thuế và lịch sử, tra được theo email người mua (<a href="https://support.google.com/googleplay/android-developer/answer/2741495?hl=en">Play Console Help: orders</a>).</li>

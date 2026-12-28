@@ -26,7 +26,7 @@
 <li>the files you have made, until you delete them in the app (there is no limit, and none is removed by itself)</li>
 <li>your settings, such as paper size</li>
 <li>if the app ever cannot read its saved data, a copy of that unreadable file, which can still contain the names of your files. Deleting things inside the app does not remove this copy; "Clear storage" or uninstalling does</li>
-<li>whether you have bought the one-time Pro purchase</li>
+<li>whether you have bought the one-time Pro purchase, and whether an unlock code was entered</li>
 <li>your ad consent choice</li>
 </ul>
 <h3>Android backup</h3>
@@ -46,10 +46,11 @@
 </ul>
 <p>Google uses this for advertising, analytics and fraud prevention, and encrypts it in transit (TLS). The app does not hand your content to the ads library. You can reset or delete the advertising ID in the Android settings.</p>
 <h3>Consent: User Messaging Platform (UMP)</h3>
-<p>Each time the app opens (except once you have bought the one-time Pro purchase, see below), Google's User Messaging Platform (UMP) checks with Google whether you must be asked for consent where you are; like any internet request, this shows Google your IP address. Where consent is required you see a message, your choice is kept on your phone, and you can change it under "Ad privacy options" in the app's settings (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). The ads library is started only once this check, on this launch or an earlier one, has allowed ads to be requested.</p>
+<p>Each time the app opens (except once you have bought the one-time Pro purchase or entered an unlock code, see below), Google's User Messaging Platform (UMP) checks with Google whether you must be asked for consent where you are; like any internet request, this shows Google your IP address. Where consent is required you see a message, your choice is kept on your phone, and you can change it under "Ad privacy options" in the app's settings (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). The ads library is started only once this check, on this launch or an earlier one, has allowed ads to be requested.</p>
 <p>After you buy the one-time Pro purchase, the app requests and shows no more ads, and it no longer starts the ads library or the consent check once Google Play has confirmed the purchase on this phone.</p>
 <h3>Purchases: Google Play Billing</h3>
 <p>The one-time Pro purchase is sold by Google Play through Google Play Billing. You pay Google; the app never sees your card or bank details. The app asks Google Play whether your account owns the purchase and remembers the answer. Google also states that its billing library logs whether billing requests succeed and any connection problems, to improve the library (<a href="https://developer.android.com/google/play/billing/release-notes">Google Play Billing Library release notes (logging, version 6.0)</a>). Google's own privacy policy covers your payment.</p>
+<p>The settings also take an unlock code, which opens the same as the purchase, and from the next launch on the ads library and the consent check are no longer started. The app checks the code on your phone and sends it to nobody.</p>
 <h3>Scanning: ML Kit document scanner</h3>
 <p>Scanning uses the ML Kit document scanner, part of Google Play services. Google Play services downloads it the first time and uses the camera, so the app needs no camera permission. Google says the whole scanning flow runs on the phone (<a href="https://developers.google.com/ml-kit/vision/doc-scanner">ML Kit document scanner</a>), and that ML Kit does not send your images or the results to Google (<a href="https://developers.google.com/ml-kit/terms">ML Kit terms (on-device processing)</a>).</p>
 <p>ML Kit does send Google usage and performance figures. For its libraries Google lists: device and app information, per-installation identifiers, performance, settings, input and output sizes, events and error codes, encrypted with HTTPS and not passed to third parties (<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>; that list does not name the document scanner separately).</p>
@@ -97,7 +98,7 @@
 <li>các file bạn đã làm xong, cho tới khi bạn xóa trong app (không giới hạn số lượng và không file nào tự bị xóa)</li>
 <li>cài đặt của bạn, như khổ giấy</li>
 <li>nếu có lúc app không đọc được dữ liệu đã lưu, một bản chép của file hỏng đó, trong đó có thể vẫn còn tên các file của bạn. Xóa từng mục trong app không xóa bản chép này; "Xóa dữ liệu" hoặc gỡ app thì xóa được</li>
-<li>việc bạn đã mua gói Pro mua một lần hay chưa</li>
+<li>việc bạn đã mua gói Pro mua một lần hay chưa, và việc đã nhập mã mở khóa hay chưa</li>
 <li>lựa chọn đồng ý quảng cáo</li>
 </ul>
 <h3>Bản sao lưu của Android</h3>
@@ -117,10 +118,11 @@
 </ul>
 <p>Google dùng dữ liệu này cho quảng cáo, phân tích và chống gian lận, và mã hóa khi truyền (TLS). App không đưa nội dung của bạn cho thư viện quảng cáo. Bạn có thể đặt lại hoặc xóa mã quảng cáo trong phần cài đặt Android.</p>
 <h3>Đồng ý quảng cáo: User Messaging Platform (UMP)</h3>
-<p>Mỗi lần mở app (trừ khi bạn đã mua gói Pro, xem bên dưới), User Messaging Platform (UMP) của Google hỏi Google xem ở nơi bạn đang ở có cần xin đồng ý không; như mọi kết nối mạng, Google thấy địa chỉ IP của bạn. Nơi nào bắt buộc thì bạn sẽ thấy một bảng hỏi, lựa chọn được lưu trên máy, và bạn đổi lại được ở mục "Tùy chọn quyền riêng tư quảng cáo" trong cài đặt của app (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). Thư viện quảng cáo chỉ được khởi động khi bước kiểm tra này, ở lần mở này hoặc một lần trước đó, đã cho phép xin quảng cáo.</p>
+<p>Mỗi lần mở app (trừ khi bạn đã mua gói Pro hoặc đã nhập mã mở khóa, xem bên dưới), User Messaging Platform (UMP) của Google hỏi Google xem ở nơi bạn đang ở có cần xin đồng ý không; như mọi kết nối mạng, Google thấy địa chỉ IP của bạn. Nơi nào bắt buộc thì bạn sẽ thấy một bảng hỏi, lựa chọn được lưu trên máy, và bạn đổi lại được ở mục "Tùy chọn quyền riêng tư quảng cáo" trong cài đặt của app (<a href="https://developers.google.com/admob/android/next-gen/privacy/gdpr">AdMob: consent with the User Messaging Platform</a>). Thư viện quảng cáo chỉ được khởi động khi bước kiểm tra này, ở lần mở này hoặc một lần trước đó, đã cho phép xin quảng cáo.</p>
 <p>Sau khi bạn mua gói Pro mua một lần, app không xin và không hiện quảng cáo nữa, và khi Google Play đã xác nhận giao dịch mua trên điện thoại này thì app không còn khởi động thư viện quảng cáo hay bước kiểm tra đồng ý.</p>
 <h3>Mua hàng: Google Play Billing</h3>
 <p>Gói Pro mua một lần do Google Play bán, qua Google Play Billing. Bạn trả tiền cho Google; app không bao giờ thấy thẻ hay tài khoản ngân hàng của bạn. App hỏi Google Play xem tài khoản của bạn đã mua chưa và ghi nhớ câu trả lời. Google cũng cho biết thư viện thanh toán ghi lại việc yêu cầu thanh toán thành công hay thất bại và lỗi kết nối, để cải thiện thư viện (<a href="https://developer.android.com/google/play/billing/release-notes">Google Play Billing Library release notes (logging, version 6.0)</a>). Việc thanh toán theo chính sách quyền riêng tư của Google.</p>
+<p>Phần cài đặt còn nhận mã mở khóa, có tác dụng như khi mua, và từ lần mở app sau, thư viện quảng cáo cùng bước kiểm tra đồng ý không còn khởi động. App kiểm tra mã ngay trên điện thoại và không gửi mã cho ai.</p>
 <h3>Quét tài liệu: ML Kit document scanner</h3>
 <p>Tính năng quét dùng ML Kit document scanner, một phần của Google Play services. Google Play services tải bộ quét về ở lần đầu và tự dùng máy ảnh, nên app không cần quyền máy ảnh. Google cho biết toàn bộ quá trình quét chạy trên máy (<a href="https://developers.google.com/ml-kit/vision/doc-scanner">ML Kit document scanner</a>), và ML Kit không gửi ảnh hay kết quả về Google (<a href="https://developers.google.com/ml-kit/terms">ML Kit terms (on-device processing)</a>).</p>
 <p>ML Kit có gửi cho Google số liệu về việc sử dụng và hiệu năng. Google liệt kê cho các thư viện của mình: thông tin máy và app, mã nhận dạng theo từng lần cài, hiệu năng, cấu hình, kích thước đầu vào và đầu ra, sự kiện và mã lỗi, được mã hóa bằng HTTPS và không chuyển cho bên thứ ba (<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>; danh sách này không nêu riêng bộ quét tài liệu).</p>
